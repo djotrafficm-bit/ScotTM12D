@@ -1,4 +1,5 @@
-const CACHE = 'scottm-shell-v02';
+
+const CACHE = 'scottm-shell-v03';
 const ASSETS = [
   './',
   './index.html',
